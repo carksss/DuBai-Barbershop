@@ -1,0 +1,164 @@
+body {
+    background-color: rgb(22, 21, 21);
+        }
+
+        .header {
+            background-color: #e3dfdf;
+            color: #fff;
+            padding: 10px 0;
+            text-align: center;
+        }
+        .header h1 {
+            margin: 0;
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+        }
+        .gallery a {
+            display: inline-block;
+            width: 200px;  
+            height: 200px;
+            margin: 5px;   
+            overflow: hidden;
+        }
+        .gallery img {
+            width: 100%;
+            height: 100%; 
+            object-fit: cover;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.8);
+            justify-content: center;
+            align-items: center;
+        }
+        .modal-content {
+            position: relative;
+            width: 80%;
+            height: 80%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #00000000;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .modal img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+            transition: transform 0.3s ease;
+            cursor: zoom-in;
+        }
+        .modal img.zoomed {
+            cursor: zoom-out;
+            transform: scale(2);
+        }
+        .modal:target {
+            display: flex;
+        }
+        .close-btn {
+            background-color: #f44336; 
+            color: white;
+            border: none;
+            border-radius: 50%;
+            font-size: 20px;
+            font-weight: bold;
+            width: 30px;
+            height: 30px;
+            text-align: center;
+            line-height: 30px;
+            cursor: pointer;
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            transition: transform 0.2s;
+          }
+        .close-btn:hover {
+            background: rgba(255, 0, 0, 0.7);
+        }
+
+        .upload-form {
+            text-align: center;
+            margin-top: 20px;
+            padding: 20px;
+            background-color: #333;
+            border-radius: 10px;
+        }
+
+        .upload-form input[type="file"] {
+            padding: 10px;
+            font-size: 1rem;
+            margin: 10px 0;
+            cursor: pointer;
+        }
+
+        .upload-form button {
+            padding: 10px 20px;
+            font-size: 1rem;
+            background-color: #e3dfdf;
+            color: #333;
+            border: none;
+            cursor: pointer;
+        }
+
+        .upload-form button:hover {
+            background-color: #fff;
+        }
+        footer {
+            background-color: #201e1e; 
+            color: #fff;
+            text-align: center;
+            padding: 2rem 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .social-media {
+            margin-bottom: 1rem; 
+            display: flex; 
+            gap: 1rem;
+        }
+        
+        .social-media a {
+            color: #daa520;
+            font-size: 1.5rem; 
+            transition: color 0.3s ease;
+        }
+        
+        .social-media a:hover {
+            color: #000000; 
+        }
+        
+        .social-media i {
+          
+        }
+        
+      
+        @media (max-width: 768px) {
+            .social-media {
+                flex-direction: column; 
+                align-items: center; 
+            }
+        }
+        .contact02{
+           
+        }

@@ -1,0 +1,82 @@
+/* Admin Panel Styles */
+
+.admin-container {
+    margin: 2rem;
+}
+
+.admin-container h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color: #f4f4f4;
+    position: sticky;
+    top: 0; /* Sticks header to the top */
+    z-index: 1; /* Ensures header appears above other content */
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.admin-container {
+    margin: 2rem;
+    overflow-x: auto; /* Adds horizontal scrolling if table overflows */
+}
+
+/* Footer Styling */
+footer {
+    text-align: center;
+    margin-top: 2rem;
+    padding: 1rem;
+    background-color: #333;
+    color: white;
+}
+
+/* Parent container styling */
+.admin-container {
+    padding: 20px;
+    margin: 0 auto;
+}
+
+/* Align Search and Sort Controls to the right */
+.right-controls {
+    display: flex;
+    justify-content: flex-end; /* Align to the right */
+    gap: 10px; /* Adds space between elements */
+    margin-bottom: 15px; /* Adds spacing between controls and table */
+}
+
+.right-controls input {
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.right-controls button {
+    background-color: #daa520;
+    color: #fff;
+    border: none;
+    padding: 5px 15px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.right-controls button:hover {
+    background-color: #0056b3;
+}

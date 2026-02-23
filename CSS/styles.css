@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    padding: 0px;
+    margin: 0px;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Times New Roman', Times, serif;
+    nav{background: rgb(19, 4, 105);
+        height: 80px;
+        width: 100%;
+    }
+    label.shopname{
+        color: white;
+        font-size: 35px;
+        line-height: 80px;
+        padding: 0 30px;
+        font-weight: bold;
+    }
+    nav ul{
+        float: right;
+        margin-right: 20px;
+    }
+    nav ul li{
+        display: inline-block;
+        line-height: 80px;
+        margin: 0 5px;
+    }
+    nav ul li a{
+        color: white;
+        font-size: 17px;
+        padding: 7px 13px;
+        border-radius: 3px;
+        text-transform: uppercase;
+    }
+    a.active,a:hover{
+        background: rgb(54, 22, 235);
+        transition: .5s;
+    }
+    img {
+        width: 800px;
+        height: 400px;
+    }
+    .logocon{
+       text-align: center;
+        margin-top: 10px;
+
+    }
+    .logocon img{
+        max-width: 400px;
+        height: 200px;
+        display: block;
+        margin: 0 auto;
+    }
+    .Reservation{
+        text-align: center;
+    }
+    .reserve{
+        background-color: brown;
+        color: white;
+        border-radius: 10px;
+        padding: 6px;
+        font-size: 18px;
+    }
+}

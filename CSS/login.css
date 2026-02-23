@@ -1,0 +1,48 @@
+/* Login Container Styles */
+.login-container {
+    font-family: 'Times New Roman', Times, serif; /* Matching font */
+    width: 300px;
+    margin: 100px auto;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.login-container h1 {
+    font-family: 'Times New Roman', Times, serif; /* Matching font */
+    margin-bottom: 20px;
+    color: #333; /* Optional: Darker color for better readability */
+}
+
+.login-container input {
+    font-family: 'Times New Roman', Times, serif; /* Matching font */
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.login-container button {
+    font-family: 'Times New Roman', Times, serif; /* Matching font */
+    width: 100%;
+    padding: 10px;
+    background: #333;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.login-container button:hover {
+    background: #555;
+}
+
+#error-msg {
+    font-family: 'Times New Roman', Times, serif; /* Matching font */
+    margin-top: 10px;
+    font-size: 14px;
+    color: red;
+}

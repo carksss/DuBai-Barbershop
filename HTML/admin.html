@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DuBai Barbershop Admin</title>
+    <link rel="stylesheet" href="../CSS/nav.css">
+    <link rel="stylesheet" href="../CSS/admin.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <nav>
+        <a href="navig.html"><label class="shopname">DuBai Barbershop</label></a>
+        <ul>
+            <li><a href="navig.html">Home</a></li>
+            <li><a href="service.html">Services</a></li> 
+            <li><a href="testimonial.html">Testimonial</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a class="active" href="admin.html">Admin</a></li>
+        </ul>
+    </nav>
+    <div class="admin-container">
+        <h1>Admin Panel - Manage Reservations</h1>
+    
+      <!-- Search and Sort Controls -->
+<div class="controls right-controls">
+    <input type="text" id="searchEmail" placeholder="Search by email" />
+    <button onclick="searchByEmail()">Search</button>
+
+    <select id="sortOptions" onchange="sortReservations()">
+        <option value="latest">Sort by Latest</option>
+        <option value="oldest">Sort by Oldest</option>
+        <option value="service">Sort by Service</option>
+    </select>
+</div>
+
+
+    
+<div style="max-height: 400px; overflow-y: auto;">
+    <table id="adminTable">
+      <thead>
+        <tr>
+          <th>Email</th>
+          <th>Date</th>
+          <th>Time</th>
+          <th>Service</th>
+          <th>Barber</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Data will be inserted here by JavaScript -->
+      </tbody>
+    </table>
+  </div>
+  
+    </div>
+    </div>
+
+    <footer>
+        <div class="social-media">
+            <a href="https://www.facebook.com/DubaiBarbershopOfficial" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://www.google.com/maps/place/DuBai+BARBERSHOP/@14.1103449,122.9537071,17z/data=!3m1!4b1!4m6!3m5!1s0x3398ae5813a7b77f:0x2fd18e7a479a9bd9!8m2!3d14.1103449!4d122.956282!16s%2Fg%2F11sb_0l13v?entry=ttu&g_ep=EgoyMDI0MTIwNC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">
+                <i class="fas fa-map-marker-alt"></i>
+            </a>
+        </div>
+        <p>© 2024 DuBai Barbershop. All rights reserved.</p>
+        <div class="contact02">
+            <p>Contact us:<br>0933-291-0202</p>
+        </div>
+    </footer>
+
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase.js"></script>
+    <script src="../JavaScript/admin.js"></script>
+</body>
+</html>

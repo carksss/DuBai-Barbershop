@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login</title>
+    <link rel="stylesheet" href="../CSS/nav.css">
+    <link rel="stylesheet" href="../CSS/login.css">
+    <style>
+        /* Add some basic styling directly in the HTML for simplicity.  You can move this to login.css */
+        .login-container {
+            width: 300px; /* Adjust as needed */
+            margin: 50px auto; /* Center the container */
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+        }
+        .login-container h1{
+            text-align: center;
+        }
+        .login-container label{
+            display: block;
+            margin-bottom: 5px;
+        }
+        .login-container input{
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+            box-sizing: border-box;
+        }
+
+    </style>
+    
+</head>
+<body>
+    
+    <nav>
+        <a href="navig.html"><label class="shopname">DuBai Barbershop</label></a>
+        <ul>
+            <li><a href="navig.html">Home</a></li>
+            <li><a class="active" href="service.html">Services</a></li> 
+            <li><a href="testimonial.html">Testimonial</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="login.html">Admin</a></li>
+        </ul>
+    </nav>
+
+    <div class="login-container">
+        <h1>Admin Login</h1>
+        <form id="loginForm">
+            <label for="username">Username:</label>
+            <input type="text" id="username" placeholder="Username" required>
+            <label for="password">Password:</label>
+            <input type="password" id="password" placeholder="Password" required>
+            <button type="submit">Login</button>
+        </form>
+        <p id="error-msg" style="color: red; display: none; text-align: center;">Incorrect username or password. Please try again.</p>
+    </div>
+
+    <footer>
+        <p>© 2024 DuBai Barbershop. All rights reserved.</p>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="../JavaScript/login.js"></script>
+
+</body>
+</html>

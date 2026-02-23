@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonial Page</title>
+    <link rel="stylesheet" href="../CSS/nav.css">
+    <link rel="stylesheet" href="../CSS/testimonial.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <nav>
+        <a href="navig.html"><label class="shopname">DuBai Barbershop</label></a>
+        <ul>
+            <li><a href="navig.html">Home</a></li>
+            <li><a href="service.html">Services</a></li> 
+            <li><a class="active" href="testimonial.html">Testimonial</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="login.html">Admin</a></li>
+        </ul>
+    </nav>
+    <div class="comment-section">
+        <h2>Comments</h2>
+        <div class="comment-form">
+            <form class="gmail" onsubmit="return addgmail(event)">
+                <label for="myEmail">Input Gmail</label>
+                <input type="email" id="myEmail" placeholder="someone@gmail.com" required>
+                <div class="commentbx">
+                    <div class="rate">
+                        <label for="ratings">Rating:</label>
+                        <input type="radio" id="Good" name="ratings1" value="Good" required>
+                        <label for="Good">Good</label>
+                        <input type="radio" id="Bad" name="ratings1" value="Bad">
+                        <label for="Bad">Bad</label>
+                    </div>
+                    <label for="comment-input">Comment:</label>
+                    <textarea id="comment-input" placeholder="Write your comment here..." required></textarea>
+                    <button type="submit" class="Submit">Post Comment</button>
+                </div>
+            </form>
+        </div>
+
+        <div>
+            <label for="filterReviews">Filter Reviews:</label>
+            <select id="filterReviews" onchange="displayComments()">
+                <option value="all">All Reviews</option>
+                <option value="Good">Good</option>
+                <option value="Bad">Bad</option>
+            </select>
+        </div>
+
+        <div class="comments" id="comments-container"></div>
+    </div>
+
+    <footer>
+        <div class="social-media">
+            <a href="https://www.facebook.com/DubaiBarbershopOfficial" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://www.google.com/maps/place/DuBai+BARBERSHOP/@14.1103449,122.9537071,17z/data=!3m1!4b1!4m6!3m5!1s0x3398ae5813a7b77f:0x2fd18e7a479a9bd9!8m2!3d14.1103449!4d122.956282!16s%2Fg%2F11sb_0l13v?entry=ttu&g_ep=EgoyMDI0MTIwNC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">
+                <i class="fas fa-map-marker-alt"></i>
+            </a>
+        </div>
+        <p>© 2024 DuBai Barbershop. All rights reserved.</p>
+        <div class="contact02">
+            <p>Contact us:<br>0933-291-0202</p>
+        </div>
+    </footer>
+
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase.js"></script>
+    <script src="../JavaScript/testimonial.js"></script>
+</body>
+</html>

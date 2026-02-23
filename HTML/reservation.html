@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make a Reservation - DuBai Barbershop</title>
+    <link rel="stylesheet" href="../CSS/reservation.css">
+    <link rel="stylesheet" href="../CSS/nav.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Home Page - DuBai Barbershop</title>
+
+</head>
+<body>
+    <nav>
+        <a href="navig.html"><label class="shopname">DuBai Barbershop</label></a>
+        <ul>
+            <li><a href="navig.html">Home</a></li>
+            <li><a href="service.html">Services</a></li> 
+            <li><a href="testimonial.html">Testimonial</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="login.html">Admin</a></li>
+        </ul>
+    </nav>
+    <div class="reservt">
+        <div class="information">
+            <div class="Login_title">
+                <span>Reservation</span>
+            </div>
+            <div class="input">
+                <div class="input_wrapper">
+                    <label>Email</label>
+                    <input type="email" id="username" placeholder="Enter your Gmail address" required>
+                </div>
+
+            <div class="date">
+                <label>Select a Date</label>
+                <input type="date" name="mydate" id="mydate">
+            </div>
+            <div class="input_wrapper">
+                <input type="radio" id="morning" name="meridiem1" value="morning" required>AM
+                <input type="radio" id="afternoon" name="meridiem1" value="afternoon" required>PM
+                
+                <!-- Time picker dropdown -->
+                <div class="time_pick">
+                    <select id="timeSelect">
+                        <!-- Morning times -->
+                        <option value="" selected disabled>Select a Time</option>
+                        <option value="8:00" class="morning_op">8:00</option>
+                        <option value="8:30" class="morning_op">8:30</option>
+                        <option value="9:00" class="morning_op">9:00</option>
+                        <option value="9:30" class="morning_op">9:30</option>
+                        <option value="10:00" class="morning_op">10:00</option>
+                        <option value="10:30" class="morning_op">10:30</option>
+                        <option value="11:00" class="morning_op">11:00</option>
+                        <option value="11:30" class="morning_op">11:30</option>
+                        <option value="12:00" class="morning_op">12:00</option>
+                        <option value="12:30" class="morning_op">12:30</option>
+
+                        <!-- Afternoon times -->
+                        <option value="1:00" class="afternoon_op">1:00</option>
+                        <option value="1:30" class="afternoon_op">1:30</option>
+                        <option value="2:00" class="afternoon_op">2:00</option>
+                        <option value="2:30" class="afternoon_op">2:30</option>
+                        <option value="3:00" class="afternoon_op">3:00</option>
+                        <option value="3:30" class="afternoon_op">3:30</option>
+                        <option value="4:00" class="afternoon_op">4:00</option>
+                        <option value="4:30" class="afternoon_op">4:30</option>
+                        <option value="5:00" class="afternoon_op">5:00</option>
+                        <option value="5:30" class="afternoon_op">5:30</option>
+                    </select>
+                </div>
+            </div>
+                <div class="service1">
+                    <label>Services</label>
+                    <select>
+                        <option value="Haircut">Haircut 100</option>
+                        <option value="Haircut w/ Shampoo, Conditioner and Blower">Haircut w/ Shampoo, Conditioner and Blower 150</option>
+                        <option value="Haircut and Shave">Haircut and Shave 200</option>
+                        <option value="Haircut and Shave w/ Conditioner and Blower">Haircut and Shave w/ Conditioner and Blower 250</option>
+                        <option value="Haircut and Hair Color">Haircut and Hair Color 350</option>
+
+                    </select>
+                </div>
+            </div>
+            <div class="select brb">
+                <button onclick="openBarberPopup()">Select A Barber</button>
+                <div id="selectedBarber" class="barber-name-display">
+                    <span>No barber selected</span>
+                </div>
+            </div>
+            <div class="submits">
+                <button class="Submit" onclick="confirmAction()">Submit</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Popup Modal for Barber Selection -->
+    <div id="barberPopup" class="popup-overlay">
+        <div class="popup-content">
+            <span class="close-btn" onclick="closeBarberPopup()">&times;</span>
+            <h2>Select a Barber</h2>
+            <ul class="barber-list">
+                <li onclick="selectBarber(this, 'Johanz')">Johanz</li>
+                <li onclick="selectBarber(this, 'Angelo')">Angelo</li>
+                <li onclick="selectBarber(this, 'Jed Loma')">Jed</li>
+                <li onclick="selectBarber(this, 'Deo')">Deo</li>
+            </ul>
+        </div>
+    </div>        
+
+    <footer>
+        <p>© 2024 DuBai Barbershop. All rights reserved.</p>
+    </footer>
+
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase.js"></script>
+    <script src="../JavaScript/reservation.js"></script>
+   
+</body>
+</html>
